@@ -1,0 +1,13 @@
+[project]
+name = "syntheticdata"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "aiohttp>=3.13.2",
+    "asyncio>=4.0.0",
+    "langchain>=1.0.3",
+    "langchain-core>=1.0.2",
+    "langchain-google-genai>=3.0.0",
+]

@@ -1,0 +1,37 @@
+   01 EMASSTRT.
+  * Notify CICS System Start Event
+     02 CMASNAME       PIC X(0008).
+  * CMAS Name
+     02 PLEXNAME       PIC X(0008).
+  * CICSPlex Name
+     02 CSYSNAME       PIC X(0008).
+  * CICS System Name
+     02 MON-SPEC       PIC X(0008).
+  * Monitor Spec Name
+     02 RTA-SPEC       PIC X(0008).
+  * Real Time Analysis Spec Name
+     02 WLM-SPEC       PIC X(0008).
+  * Work Load Manager Spec Name
+     02 STATUS-R       PIC X(0001).
+  * Status                              -- RESERVED WORD --
+       88 LOCAL        VALUE X'80'.
+  * Local MAS
+       88 REMOTE       VALUE X'40'.
+  * Remote MAS
+     02 DYNROUTE       PIC X(0001).
+  * Dynamic Routing Mode
+       88 ACTIVE       VALUE X'01'.
+  * Routing ACTIVE
+       88 SUSPEND      VALUE X'02'.
+  * Routing SUSPENDED
+     02 DYNTYPE        PIC X(0003).
+  * Dynamic Routing Type
+       88 WLMTOR       VALUE 'TOR'.
+  * Routing TOR
+       88 WLMAOR       VALUE 'AOR'.
+  * Routing AOR
+     02 DESC           PIC X(0030).
+  * Description
+     02 CSYSAPPL       PIC X(0008).
+  * CICS System VTAM APPLID
+     02 EYU-RSV0015    PIC X(0005).
